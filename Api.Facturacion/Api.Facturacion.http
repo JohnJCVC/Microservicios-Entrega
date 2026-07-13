@@ -1,0 +1,6 @@
+@Api.Facturacion_HostAddress = http://localhost:5171
+
+GET {{Api.Facturacion_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

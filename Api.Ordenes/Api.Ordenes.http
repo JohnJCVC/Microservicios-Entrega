@@ -1,0 +1,11 @@
+@Api.Ordenes_HostAddress = http://localhost:5018
+
+POST {{Api.Ordenes_HostAddress}}/api/products
+Content-Type: application/json
+
+{
+  "name": "Laptop Gamer 67",
+  "quantity": 10
+}
+
+###
